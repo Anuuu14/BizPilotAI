@@ -1,5 +1,6 @@
 BizPilotAI – AI-Powered Business Decision Assistant
-
+## 🌐 Live Demo
+[Launch BizPilotAI](https://bizpilotai-svgqhgpdxvwprafctibydx.streamlit.app/)
 BizPilotAI is an AI-powered business analytics application designed to help small businesses understand their sales performance, identify unusual patterns, and make smarter business decisions using data-driven insights.
 
 🚀 Features
