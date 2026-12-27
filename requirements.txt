@@ -1,2 +1,3 @@
 plotly
 google-genai
+scikit-learn
